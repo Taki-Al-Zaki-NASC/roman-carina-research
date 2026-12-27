@@ -1,0 +1,11 @@
+astropy>=6.0
+astroquery>=0.4.7
+numpy>=1.26
+pandas>=2.2
+scipy>=1.12
+matplotlib>=3.8
+opencv-python-headless>=4.9
+pillow>=10.2
+requests>=2.31
+torch>=2.2
+pyvo>=1.5

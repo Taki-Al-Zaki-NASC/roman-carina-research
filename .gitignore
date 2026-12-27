@@ -1,0 +1,26 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Raw FITS, large images, and downloaded catalog caches
+*.fits
+*.fit
+*.tar.gz
+data/
+
+# Secrets, tokens, and environment files
+.env
+.env.*
+*.pem
+*.key
+*.json.bak
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
