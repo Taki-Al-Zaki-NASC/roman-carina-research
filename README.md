@@ -1,5 +1,7 @@
 # Roman Carina & Galactic Bulge Time-Domain Analysis Pipeline
 
+[![JOSS status](https://joss.theoj.org/papers/380668df00b627b4234e1e9611cb2b7b/status.svg)](https://joss.theoj.org/papers/380668df00b627b4234e1e9611cb2b7b)
+
 Multi-epoch FITS image differencing, infrared catalog cross-matching, and differentiable gravitational microlensing modeling built on public datasets from the Nancy Grace Roman Space Telescope, ESA Gaia DR3, NASA/IPAC IRSA (2MASS, AllWISE), OGLE-IV, and KMTNet.
 
 ## Overview
