@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "roman-carina-research: Multi-Epoch FITS Differencing and Differentiable Microlensing Pipeline"
+version: 0.2.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/takialzaki/roman-carina-research"
+authors:
+  - family-names: "Al Zaki"
+    given-names: "Taki"
+    orcid: "https://orcid.org/0009-0001-0605-8348"
